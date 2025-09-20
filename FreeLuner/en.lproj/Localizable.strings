@@ -1,0 +1,39 @@
+/* 
+  Localizable.strings (English)
+  FreeLuner
+  
+  Created for internationalization support.
+*/
+
+// SettingsView strings
+"settings_title" = "FreeLuner";
+"settings_close" = "Close";
+"settings_background_description" = "Automatically run on background: add FreeLuner to dock or use keyboard shortcuts to open the application window";
+"settings_fullscreen_mode" = "Classic Launchpad (Fullscreen)";
+"settings_show_app_name" = "Show app name";
+"settings_scrolling_sensitivity" = "Scrolling sensitivity";
+"settings_sensitivity_low" = "Low";
+"settings_sensitivity_high" = "High";
+"settings_export_data" = "Export Data";
+"settings_import_data" = "Import Data";
+"settings_refresh" = "Refresh";
+"settings_reset_layout" = "Reset Layout";
+"settings_quit" = "Quit";
+"settings_reset_confirm_title" = "Confirm to reset layout?";
+"settings_reset_confirm_message" = "This will completely reset the layout: remove all folders, clear saved order, and rescan all applications. All customizations will be lost.";
+"settings_reset_button" = "Reset";
+"settings_cancel_button" = "Cancel";
+"settings_version_unknown" = "Unknown";
+
+// FolderView strings
+"folder_name_placeholder" = "Folder Name";
+
+// LaunchpadView strings
+"search_placeholder" = "Search";
+"no_apps_found" = "No apps found";
+
+// Export/Import strings
+"Choose" = "Choose";
+"Choose a destination folder to export FreeLuner data" = "Choose a destination folder to export FreeLuner data";
+"Import" = "Import";
+"Choose a folder previously exported from FreeLuner" = "Choose a folder previously exported from FreeLuner";

@@ -1,0 +1,39 @@
+/* 
+  Localizable.strings (简体中文)
+  FreeLuner
+  
+  创建用于国际化支持。
+*/
+
+// SettingsView 字符串
+"settings_title" = "FreeLuner";
+"settings_close" = "关闭";
+"settings_background_description" = "后台自动运行：将 FreeLuner 添加到程序坞或使用键盘快捷键来打开应用程序窗口";
+"settings_fullscreen_mode" = "经典启动台（全屏）";
+"settings_show_app_name" = "显示应用名称";
+"settings_scrolling_sensitivity" = "滚动敏感度";
+"settings_sensitivity_low" = "低";
+"settings_sensitivity_high" = "高";
+"settings_export_data" = "导出数据";
+"settings_import_data" = "导入数据";
+"settings_refresh" = "刷新";
+"settings_reset_layout" = "重置布局";
+"settings_quit" = "退出";
+"settings_reset_confirm_title" = "确认重置布局？";
+"settings_reset_confirm_message" = "这将完全重置布局：删除所有文件夹，清除保存的顺序，并重新扫描所有应用程序。所有自定义设置将丢失。";
+"settings_reset_button" = "重置";
+"settings_cancel_button" = "取消";
+"settings_version_unknown" = "未知";
+
+// FolderView 字符串
+"folder_name_placeholder" = "文件夹名称";
+
+// LaunchpadView 字符串
+"search_placeholder" = "搜索";
+"no_apps_found" = "未找到应用";
+
+// 导出/导入字符串
+"Choose" = "选择";
+"Choose a destination folder to export FreeLuner data" = "选择目标文件夹来导出 FreeLuner 数据";
+"Import" = "导入";
+"Choose a folder previously exported from FreeLuner" = "选择之前从 FreeLuner 导出的文件夹";
